@@ -39,7 +39,7 @@ svg {
 /* Typography */
 h2 {
   font-family: 'Sigmar', cursive;
-  font-size: 2rem;
+  font-size: 2.25rem;
   font-weight: bold;
   text-transform: uppercase;
   line-height: 1em;
@@ -84,21 +84,41 @@ button {
 .hero {
   padding: 5em 3em 2em 3em;
 
+  /* Space between hero elements */
+  > :not(:first-child) {
+    margin-top: 1em;
+  }
+
   h2,
   p {
     text-align: center;
-  }
-
-  :not(:first-child) {
-    margin-top: 1em;
   }
 }
 
 /* Cards Section */
 .cards {
   padding: 2em 0;
+
+  /* Space between cards */
+  > :not(:first-child) {
+    margin-top: 4em;
+  }
 }
 
 .card {
   background-color: #5e64ca;
+  padding: 4.5em 2em;
+  border-radius: 2.5em;
+
+  > :not(:first-child) {
+    margin-top: 1em;
+  }
+
+  h2 {
+    max-width: 12ch;
+  }
+
+  video {
+    border-radius: 2.5em;
+  }
 }
