@@ -1,3 +1,4 @@
+/* Base */
 * {
   margin: 0;
   padding: 0;
@@ -12,6 +13,13 @@ body {
   color: white;
 }
 
+/* Layout */
+main {
+  margin: 0 auto;
+  padding: 0 1.75em 2.5em 1.75em;
+}
+
+/* Media Elements */
 img {
   width: 100%;
 }
@@ -22,6 +30,13 @@ video {
   display: block;
 }
 
+svg {
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+}
+
+/* Typography */
 h2 {
   font-family: 'Sigmar', cursive;
   font-size: 2rem;
@@ -30,6 +45,60 @@ h2 {
   line-height: 1em;
 }
 
+p {
+  font-size: 1.125em;
+  font-weight: 500;
+}
+
+/* Buttons */
+button {
+  display: inline-block;
+  padding: 0.875em 1em;
+  border: none;
+  border-radius: 0.875em;
+  margin: 0 auto;
+  width: 100%;
+  font-family: inherit;
+  font-size: 1.25em;
+  font-weight: 400;
+
+  /* Open Button */
+  &.primary {
+    background-color: #5e64ca;
+    color: white;
+  }
+
+  /* Download Button */
+  &.secondary {
+    background-color: white;
+    color: black;
+  }
+
+  svg {
+    vertical-align: middle;
+    margin-right: 0.35em;
+  }
+}
+
+/* Hero Section */
 .hero {
-  text-align: center;
+  padding: 5em 3em 2em 3em;
+
+  h2,
+  p {
+    text-align: center;
+  }
+
+  :not(:first-child) {
+    margin-top: 1em;
+  }
+}
+
+/* Cards Section */
+.cards {
+  padding: 2em 0;
+}
+
+.card {
+  background-color: #5e64ca;
 }
