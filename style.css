@@ -83,7 +83,7 @@ button {
 
 /* Hero Section */
 .hero {
-  padding: 5em 3em 2em 3em;
+  padding: 5em 3em 2.33em 3em;
 
   /* Space between hero elements */
   > :not(:first-child) {
@@ -98,7 +98,7 @@ button {
 
 /* Cards Section */
 .cards {
-  padding: 2em 0;
+  padding: 2.33em 0;
 
   /* Space between cards */
   > :not(:first-child) {
@@ -107,19 +107,30 @@ button {
 }
 
 .card {
+  position: relative;
   background-color: #5e64ca;
   padding: 4.5em 2em;
   border-radius: 2.5em;
 
-  > :not(:first-child) {
-    margin-top: 1em;
+  .badge {
+    width: 7em;
+    position: absolute;
+    top: 0;
+    left: 0;
+    translate: 50% -50%;
   }
 
-  h2 {
-    max-width: 12ch;
-  }
+  .content {
+    > :not(:first-child) {
+      margin-top: 1em;
+    }
 
-  video {
-    border-radius: 2.5em;
+    h2 {
+      max-width: 12ch;
+    }
+
+    video {
+      border-radius: 2.5em;
+    }
   }
 }
