@@ -67,6 +67,7 @@ button {
   &.primary {
     background-color: #5e64ca;
     color: white;
+    font-weight: 500;
   }
 
   /* Download Button */
