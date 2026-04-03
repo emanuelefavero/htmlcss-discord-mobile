@@ -109,7 +109,8 @@ button {
 
 .card {
   position: relative;
-  background-color: #5e64ca;
+  background: #5e64ca; /* Fallback for older browsers */
+  background: linear-gradient(180deg, rgb(50, 52, 136), rgb(85, 94, 220));
   padding: 4.5em 2em;
   border-radius: 2.5em;
 
