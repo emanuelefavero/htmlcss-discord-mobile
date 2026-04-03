@@ -3,14 +3,17 @@
   --background: #1a1d76;
   --foreground: #fff;
   --primary: #5e64ca;
-  --gradient: linear-gradient(180deg, rgb(50, 52, 136), rgb(85, 94, 220));
+  --primary-hover: #4b51b1;
+  --secondary: var(--foreground);
+  --secondary-hover: #c7c8ce;
+  --gradient: linear-gradient(180deg, #323488, #555edc);
 
   /* Typography */
   --font-body: 'DM Sans', sans-serif;
   --font-display: 'Sigmar', cursive;
 
   /* Border Radius */
-  --radius-button: 0.875rem;
+  --radius-cta: 0.875rem;
   --radius-card: 2.5rem;
 
   /* Spacing */
@@ -68,27 +71,38 @@ p {
   letter-spacing: 0.02rem;
 }
 
-/* Buttons */
-button {
+/* CTA Links */
+a.cta {
+  text-align: center;
+  text-decoration: none;
   display: inline-block;
   padding: 0.875rem 1rem;
   border: none;
-  border-radius: var(--radius-button);
+  border-radius: var(--radius-cta);
   margin: 0 auto;
   width: 100%;
   font-family: inherit;
   font-size: 1.25rem;
   font-weight: 400;
+  transition: background-color 0.3s ease;
 
   &.primary {
     background-color: var(--primary);
     color: var(--foreground);
     font-weight: 500;
+
+    &:hover {
+      background-color: var(--primary-hover);
+    }
   }
 
   &.secondary {
-    background-color: var(--foreground);
+    background-color: var(--secondary);
     color: var(--background);
+
+    &:hover {
+      background-color: var(--secondary-hover);
+    }
   }
 
   svg {
