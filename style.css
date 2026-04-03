@@ -115,11 +115,13 @@ button {
   border-radius: 2.5em;
 
   .badge {
-    width: 7em;
+    --width: 7em;
+
+    width: var(--width);
     position: absolute;
     top: 0;
-    left: 0;
-    translate: 50% -50%;
+    left: 50%;
+    translate: -50% -50%;
   }
 
   .content {
