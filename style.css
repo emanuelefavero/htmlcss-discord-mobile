@@ -1,3 +1,11 @@
+:root {
+  /* Colors */
+  --background: #1a1d76;
+  --foreground: #fff;
+  --primary: #5e64ca;
+  --gradient: linear-gradient(180deg, rgb(50, 52, 136), rgb(85, 94, 220));
+}
+
 /* Base */
 * {
   margin: 0;
@@ -9,8 +17,8 @@ body {
   width: 512px;
   margin: 0 auto;
   font-family: 'DM Sans', sans-serif;
-  background-color: #1a1d76;
-  color: white;
+  background-color: var(--background);
+  color: var(--foreground);
 }
 
 /* Layout */
@@ -65,15 +73,15 @@ button {
 
   /* Open Button */
   &.primary {
-    background-color: #5e64ca;
-    color: white;
+    background-color: var(--primary);
+    color: var(--foreground);
     font-weight: 500;
   }
 
   /* Download Button */
   &.secondary {
-    background-color: white;
-    color: black;
+    background-color: var(--foreground);
+    color: var(--background);
   }
 
   svg {
@@ -109,15 +117,13 @@ button {
 
 .card {
   position: relative;
-  background: #5e64ca; /* Fallback for older browsers */
-  background: linear-gradient(180deg, rgb(50, 52, 136), rgb(85, 94, 220));
+  background: var(--primary); /* Fallback for older browsers */
+  background: var(--gradient);
   padding: 4.5em 2em;
   border-radius: 2.5em;
 
   .badge {
-    --width: 7em;
-
-    width: var(--width);
+    width: 7em;
     position: absolute;
     top: 0;
     left: 50%;
